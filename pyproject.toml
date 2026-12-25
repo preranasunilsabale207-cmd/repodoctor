@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repodoctor-local"
+version = "0.1.0"
+description = "Offline repository readiness checks for open-source maintainers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["open-source", "maintenance", "repository", "audit", "cli"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Environment :: Console"]
+
+[project.scripts]
+repodoctor = "repodoctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

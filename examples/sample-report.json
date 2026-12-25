@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "pass": 1,
+    "missing": 9,
+    "skipped": 0
+  },
+  "findings": [
+    {
+      "id": "readme",
+      "severity": "error",
+      "status": "pass",
+      "title": "README",
+      "evidence": "README.md",
+      "recommendation": "Explain purpose, installation and a minimal example."
+    },
+    {
+      "id": "license",
+      "severity": "error",
+      "status": "missing",
+      "title": "License file",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Choose a suitable open-source license with the rights holder."
+    },
+    {
+      "id": "contributing",
+      "severity": "warning",
+      "status": "missing",
+      "title": "Contribution guide",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Document setup, tests and how to submit changes."
+    },
+    {
+      "id": "security",
+      "severity": "warning",
+      "status": "missing",
+      "title": "Security policy",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Provide a private vulnerability reporting route."
+    },
+    {
+      "id": "changelog",
+      "severity": "info",
+      "status": "missing",
+      "title": "Change log",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Record notable changes and version history."
+    },
+    {
+      "id": "ci",
+      "severity": "warning",
+      "status": "missing",
+      "title": "CI configuration",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Automate relevant build and test checks."
+    },
+    {
+      "id": "tests",
+      "severity": "warning",
+      "status": "missing",
+      "title": "Test files",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Add meaningful automated tests for critical behavior."
+    },
+    {
+      "id": "ignore",
+      "severity": "info",
+      "status": "missing",
+      "title": "Ignore rules",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Ignore local caches, build output and private configuration."
+    },
+    {
+      "id": "manifest",
+      "severity": "info",
+      "status": "missing",
+      "title": "Build or package manifest",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Document reproducible build or installation steps, as appropriate."
+    },
+    {
+      "id": "conduct",
+      "severity": "info",
+      "status": "missing",
+      "title": "Code of conduct",
+      "evidence": "No recognized non-empty regular file found.",
+      "recommendation": "Define expectations and a reporting route for community conduct."
+    }
+  ]
+}
